@@ -267,3 +267,4 @@ p { color: var(--muted); font-size: clamp(15px, 1.25vw, 18px); }
   .cards--single .card__art { min-height: 0; height: 170px; }
   .cards--single .card__body { padding: 22px 24px 26px; }
 }
+.cards--single .art--img img { object-position: 0% 50%; }
