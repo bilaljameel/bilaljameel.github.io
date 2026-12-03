@@ -256,3 +256,14 @@ p { color: var(--muted); font-size: clamp(15px, 1.25vw, 18px); }
 .btn--soon { cursor: default; color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
 .btn--soon:hover { transform: none; }
 .socials { flex-wrap: wrap; justify-content: center; }
+
+/* one featured project: wide card, image beside text */
+.cards--single { grid-template-columns: 1fr; max-width: 1000px; }
+.cards--single .card { flex-direction: row; }
+.cards--single .card__art { flex: 1.15; height: auto; min-height: 300px; }
+.cards--single .card__body { flex: 1; padding: 32px; justify-content: center; }
+@media (max-width: 760px) {
+  .cards--single .card { flex-direction: column; }
+  .cards--single .card__art { min-height: 0; height: 170px; }
+  .cards--single .card__body { padding: 22px 24px 26px; }
+}
