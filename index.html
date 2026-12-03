@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bilal Bhatti — Software & Game Developer</title>
+  <meta name="description" content="Portfolio of Bilal Bhatti, software and game developer. Mobile games, multiplayer servers and interactive 3D on the web." />
+  <meta name="theme-color" content="#05060f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- 3D scene sits behind everything -->
+  <canvas id="webgl" aria-hidden="true"></canvas>
+
+  <div class="loader" id="loader">
+    <div class="loader__ring"></div>
+    <span class="mono">booting scene…</span>
+  </div>
+
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="nav">
+    <a href="#hero" class="nav__logo mono">&lt;bilal.bhatti<span class="accent">/&gt;</span></a>
+    <nav class="nav__links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="hero" class="section hero" data-index="0">
+      <div class="hero__inner">
+        <p class="eyebrow mono reveal">// software &amp; game developer</p>
+        <h1 class="hero__title">
+          <span class="line"><span class="split">Hi, I'm Bilal Bhatti.</span></span>
+          <span class="line"><span class="split">I build <em>games</em></span></span>
+          <span class="line"><span class="split">&amp; the servers behind them.</span></span>
+        </h1>
+        <p class="hero__sub reveal">Mobile games, real-time multiplayer back-ends and interactive 3D for the web.</p>
+        <div class="hero__cta reveal">
+          <a href="#projects" class="btn btn--primary">View my work</a>
+          <a href="#contact" class="btn">Get in touch</a>
+        </div>
+      </div>
+      <div class="scroll-hint mono" aria-hidden="true"><span></span>scroll to fly</div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section about" data-index="1">
+      <div class="panel panel--right">
+        <p class="eyebrow mono reveal">01 — about</p>
+        <h2 class="reveal">From the first pixel to the last packet.</h2>
+        <p class="reveal">
+          I'm a developer who enjoys the whole stack of a game: gameplay and feel on the device,
+          the networking that keeps players in sync, and the cloud server that keeps it all running.
+          I care about smooth 60&nbsp;fps, small downloads and code that is easy to change.
+        </p>
+        <div class="stats reveal">
+          <div><strong data-count="5">0</strong><span>years coding</span></div>
+          <div><strong data-count="10">0</strong><span>projects shipped</span></div>
+          <div><strong data-count="1">0</strong><span>live multiplayer game</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section skills" data-index="2">
+      <div class="panel panel--left">
+        <p class="eyebrow mono reveal">02 — toolkit</p>
+        <h2 class="reveal">What I work with.</h2>
+        <div class="skill-groups">
+          <div class="skill-group reveal">
+            <h3 class="mono">game dev</h3>
+            <ul><li>libGDX</li><li>Kotlin</li><li>Game physics</li><li>Shaders</li><li>Level design</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3 class="mono">mobile</h3>
+            <ul><li>Android</li><li>Play Billing</li><li>Push notifications</li><li>Google / Facebook login</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3 class="mono">back-end</h3>
+            <ul><li>Java</li><li>TCP / UDP networking</li><li>REST APIs</li><li>Linux &amp; systemd</li><li>Oracle Cloud</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3 class="mono">web</h3>
+            <ul><li>JavaScript</li><li>Three.js</li><li>GSAP</li><li>HTML &amp; CSS</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section projects" data-index="3">
+      <div class="projects__head">
+        <p class="eyebrow mono reveal">03 — selected work</p>
+        <h2 class="reveal">Things I've built.</h2>
+      </div>
+      <div class="cards">
+        <article class="card card--featured reveal" data-tilt>
+          <div class="card__art art--img" aria-hidden="true"><img src="img/skystrike.jpg" alt="" loading="lazy" width="1024" height="500" /></div>
+          <div class="card__body">
+            <p class="mono card__tag">Android · libGDX · Kotlin · Java server</p>
+            <h3>SKY STRIKE</h3>
+            <p>A fast arcade air-combat game for Android with real-time multiplayer. I built the game,
+              the TCP/UDP relay server that runs it online, the version and anti-cheat checks,
+              sign-in and in-app purchases.</p>
+            <div class="card__links">
+              <span class="btn btn--small btn--soon">Coming soon to Google Play</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tilt>
+          <div class="card__art art--grid" aria-hidden="true"></div>
+          <div class="card__body">
+            <p class="mono card__tag">Your stack here</p>
+            <h3>Project Two</h3>
+            <p>A short line about what this project does, what you built, and the result.</p>
+            <div class="card__links"><a href="#" class="btn btn--small">GitHub</a></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tilt>
+          <div class="card__art art--orb" aria-hidden="true"></div>
+          <div class="card__body">
+            <p class="mono card__tag">Your stack here</p>
+            <h3>Project Three</h3>
+            <p>A short line about what this project does, what you built, and the result.</p>
+            <div class="card__links"><a href="#" class="btn btn--small">Live demo</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section contact" data-index="4">
+      <div class="contact__inner">
+        <p class="eyebrow mono reveal">04 — contact</p>
+        <h2 class="contact__title reveal">Let's build something<br /><em>worth playing.</em></h2>
+        <p class="reveal">Open to freelance work, full-time roles and game collaborations.</p>
+        <a class="btn btn--primary btn--big reveal" href="mailto:Bilaljameelbhatti@gmail.com">Bilaljameelbhatti@gmail.com</a>
+        <div class="socials reveal">
+          <a href="tel:+923233947058" class="mono">+92 323 3947058</a>
+          <a href="https://wa.me/923233947058" class="mono" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://github.com/bilaljameel" class="mono" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <footer class="footer mono">© <span id="year"></span> Bilal Bhatti · built with Three.js</footer>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
